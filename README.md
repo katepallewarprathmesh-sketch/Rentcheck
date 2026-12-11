@@ -2,11 +2,17 @@
 
 **Is your Pune rent fair?** Rental price intelligence for Indian renters.
 
+### 🔗 Live: **https://rentcheck-pune.vercel.app**
+
+Production build running on Vercel against a live Supabase Postgres database.
+
+
 Enter a flat and its asking rent. RentCheck compares it against real, dated rental
 observations in the same locality and tells you — with a confidence level and the
 underlying comparables — whether it's a good deal, fair, or overpriced.
 
-Live app runs fully on the bundled dataset **and** on Supabase Postgres.
+Runs on Supabase Postgres in production; falls back to the bundled dataset
+when no database is configured (handy for local work and previews).
 
 ---
 
@@ -127,6 +133,17 @@ thresholds, rejected-observation exclusion, area adjustment, dataset coverage.
 `page_view`, `locality_selected`, `estimator_started`, `estimator_completed`,
 `rent_estimate_generated`, `property_submitted`, `feedback_submitted`,
 `waitlist_signup` — all written to the `events` table.
+
+## Live deployment
+
+| | |
+|---|---|
+| **URL** | https://rentcheck-pune.vercel.app |
+| **Vercel project** | `rentcheck-pune` (`prj_ZF9UAaZf55GnESbQaxRLlXgFDkt`) |
+| **Git source** | `katepallewarprathmesh-sketch/Rentcheck`, branch `main` |
+| **Database** | Supabase `bzzwxtoyjfetqyhnjgyc` (Mumbai region) |
+
+Every push to `main` deploys automatically.
 
 ## Deploying to Vercel
 
