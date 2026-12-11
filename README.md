@@ -139,7 +139,7 @@ thresholds, rejected-observation exclusion, area adjustment, dataset coverage.
 | | |
 |---|---|
 | **URL** | https://rentcheck-pune.vercel.app |
-| **Vercel project** | `rentcheck-pune` (`prj_ZF9UAaZf55GnESbQaxRLlXgFDkt`) |
+| **Vercel project** | `rentcheck-pune` (`prj_ZF9UAa4Zf55GnESbQaxRLlXgFDkt`) |
 | **Git source** | `katepallewarprathmesh-sketch/Rentcheck`, branch `main` |
 | **Database** | Supabase `bzzwxtoyjfetqyhnjgyc` (Mumbai region) |
 
