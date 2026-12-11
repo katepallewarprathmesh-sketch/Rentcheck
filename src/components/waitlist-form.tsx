@@ -86,7 +86,7 @@ export function WaitlistForm({ localities, compact = false }: Props) {
             >
               <option value="">Locality interest (optional)</option>
               {localities.map((l) => (
-                <option key={l.id} value={l.id}>{l.name}, Pune</option>
+                <option key={l.id} value={l.id}>{l.name}</option>
               ))}
             </select>
             <svg className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">

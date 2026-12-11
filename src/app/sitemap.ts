@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getLocalities } from "@/data/access";
 
-const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://rentcheck-pune.vercel.app";
+const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://rentcheck-in.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [

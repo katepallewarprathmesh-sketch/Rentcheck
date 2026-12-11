@@ -7,7 +7,7 @@ import { Analytics } from "@/components/analytics";
 export const metadata: Metadata = {
   title: "Rent calculator — check if an asking rent is fair",
   description:
-    "Enter a Pune flat's locality, size, furnishing and asking rent. Get a fair-rent estimate, range, confidence score and comparables in under a minute.",
+    "Enter a flat's locality, size, furnishing and asking rent. Get a fair-rent estimate, range, confidence score and comparables in under a minute.",
 };
 
 interface Props {

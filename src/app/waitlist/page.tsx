@@ -27,7 +27,7 @@ export default function WaitlistPage() {
           </span>
           <h1 className="h2 mt-5">Be first in your locality</h1>
           <p className="mx-auto mt-3 max-w-[44ch] text-[0.9375rem] leading-relaxed text-ink-2">
-            We&apos;re growing carefully: new Pune localities first, then new
+            We&apos;re growing carefully: more Pune localities first, then new
             cities. Leave your email and we&apos;ll only write when there&apos;s
             something worth telling you.
           </p>

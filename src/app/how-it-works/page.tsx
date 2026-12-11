@@ -71,7 +71,7 @@ export default function HowItWorksPage() {
                 <span>
                   <strong className="font-semibold text-ink">Parking</strong> — for your
                   flat&apos;s parking status, comparables are adjusted by a small
-                  premium (~3.5%) reflecting Pune market reality.
+                  premium (~3.5%) reflecting real market behaviour.
                 </span>
               </li>
             </ul>
@@ -185,7 +185,7 @@ export default function HowItWorksPage() {
                 <li>It is not a valuation of a specific property. Two 2 BHKs in the same building can rent differently based on floor, view, upkeep and landlord quirks.</li>
                 <li>It is not financial, legal or contractual advice.</li>
                 <li>It cannot predict what a particular landlord will accept.</li>
-                <li>It is not comprehensive — we cover a subset of Pune localities and configurations with enough data.</li>
+                <li>It is not comprehensive — we cover a subset of localities and configurations with enough data. Pune is our launch city.</li>
               </ul>
             </div>
           </section>

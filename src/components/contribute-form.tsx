@@ -158,7 +158,7 @@ export function ContributeForm({ localities, initialLocalityId }: Props) {
             aria-invalid={Boolean(errorFor("localityId"))}
           >
             {localities.map((l) => (
-              <option key={l.id} value={l.id}>{l.name}, Pune</option>
+              <option key={l.id} value={l.id}>{l.name}</option>
             ))}
           </select>
           {errorFor("localityId") && <p className="field-error" role="alert">{errorFor("localityId")}</p>}

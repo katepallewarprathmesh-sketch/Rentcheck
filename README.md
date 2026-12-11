@@ -2,7 +2,7 @@
 
 **Is your Pune rent fair?** Rental price intelligence for Indian renters.
 
-### 🔗 Live: **https://rentcheck-pune.vercel.app**
+### 🔗 Live: **https://rentcheck-in.vercel.app**
 
 Production build running on Vercel against a live Supabase Postgres database.
 
@@ -138,8 +138,8 @@ thresholds, rejected-observation exclusion, area adjustment, dataset coverage.
 
 | | |
 |---|---|
-| **URL** | https://rentcheck-pune.vercel.app |
-| **Vercel project** | `rentcheck-pune` (`prj_ZF9UAa4Zf55GnESbQaxRLlXgFDkt`) |
+| **URL** | https://rentcheck-in.vercel.app |
+| **Vercel project** | `rentcheck-in` (`prj_ZF9UAa4Zf55GnESbQaxRLlXgFDkt`) |
 | **Git source** | `katepallewarprathmesh-sketch/Rentcheck`, branch `main` |
 | **Database** | Supabase `bzzwxtoyjfetqyhnjgyc` (Mumbai region) |
 

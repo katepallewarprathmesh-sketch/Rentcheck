@@ -255,7 +255,7 @@ export function EstimateForm({
                 >
                   {localities.map((l) => (
                     <option key={l.id} value={l.id}>
-                      {l.name}, Pune
+                      {l.name}
                     </option>
                   ))}
                 </select>
@@ -385,7 +385,7 @@ export function EstimateForm({
                 ? "Fully furnished homes typically rent 10–14% above semi-furnished."
                 : furnishing === "unfurnished"
                   ? "Unfurnished homes typically rent 10–12% below semi-furnished."
-                  : "Semi-furnished is the most common configuration in Pune."}
+                  : "Semi-furnished is the most common configuration here."}
             </div>
           </div>
         )}
@@ -431,7 +431,7 @@ export function EstimateForm({
             <div className="rounded-xl border border-line bg-paper-2/60 p-4">
               <p className="text-[0.8125rem] font-semibold text-ink">Your property</p>
               <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-3">
-                <Summary k="Locality" v={`${selectedLocality?.name ?? "—"}, Pune`} />
+                <Summary k="Locality" v={selectedLocality?.name ?? "—"} />
                 <Summary k="Configuration" v={`${bhk} BHK`} />
                 <Summary k="Carpet area" v={`${areaNum || "—"} sqft`} />
                 <Summary

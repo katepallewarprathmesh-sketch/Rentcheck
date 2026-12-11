@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| **Production URL** | **https://rentcheck-pune.vercel.app** |
+| **Production URL** | **https://rentcheck-in.vercel.app** |
 | Alias | `rentcheck-pune-psk12.vercel.app`, `rentcheck-pune-git-main-psk12.vercel.app` |
-| Vercel project | `rentcheck-pune` — `prj_ZF9UAa4Zf55GnESbQaxRLlXgFDkt` |
+| Vercel project | `rentcheck-in` — `prj_ZF9UAa4Zf55GnESbQaxRLlXgFDkt` |
 | Deployment | `dpl_AoEYEnAA39aYQKk4scuqWkRKeJym` — **READY**, promoted to production |
 | Build time | 43.6 s (Next.js 15, Node 26.x, iad1) |
 | Git source | `katepallewarprathmesh-sketch/Rentcheck` → `main` |
@@ -76,7 +76,7 @@ ignores `project_settings` once the project already exists.
 > **Note on the earlier failed project:** `rentcheck` still exists in the team with
 > a broken probe deployment attached to `rentcheck-psk12.vercel.app`, plus orphaned
 > env vars. It is unused — safe to delete from the Vercel dashboard. The live app
-> is `rentcheck-pune`.
+> is `rentcheck-in`.
 
 ---
 
@@ -90,7 +90,7 @@ Or trigger manually with the connector:
 
 ```json
 {
-  "name": "rentcheck-pune",
+  "name": "rentcheck-in",
   "project": "prj_ZF9UAa4Zf55GnESbQaxRLlXgFDkt",
   "target": "production",
   "team_id": null,

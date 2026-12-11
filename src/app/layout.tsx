@@ -18,37 +18,39 @@ const instrumentSerif = Instrument_Serif({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://rentcheck-pune.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://rentcheck-in.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "RentCheck — Is your Pune rent fair?",
+    default: "RentCheck — Is your rent fair?",
     template: "%s · RentCheck",
   },
   description:
-    "RentCheck estimates a fair monthly rent for Pune flats using real, dated rental observations — and tells you whether the asking price is a good deal, fair, or overpriced.",
+    "RentCheck estimates a fair monthly rent using real, dated rental observations — and tells you whether the asking price is a good deal, fair, or overpriced. Live in Pune, expanding city by city.",
   applicationName: "RentCheck",
   keywords: [
+    "is my rent too high",
+    "fair rent calculator",
+    "average rent India",
+    "rent price check",
     "fair rent Pune",
     "average rent Pune",
-    "rent calculator Pune",
     "2 BHK rent Baner",
-    "is my rent too high",
   ],
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: "RentCheck",
-    title: "RentCheck — Is your Pune rent fair?",
+    title: "RentCheck — Is your rent fair?",
     description:
-      "Check any Pune flat's asking rent against comparable rental observations. Transparent method, real data, no listings spam.",
+      "Check any flat's asking rent against comparable rental observations. Transparent method, real data, no listings spam. Live in Pune.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "RentCheck — Is your Pune rent fair?",
+    title: "RentCheck — Is your rent fair?",
     description:
-      "Check any Pune flat's asking rent against comparable rental observations.",
+      "Check any flat's asking rent against comparable rental observations. Live in Pune, expanding city by city.",
   },
   robots: {
     index: true,

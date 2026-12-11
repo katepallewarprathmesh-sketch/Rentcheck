@@ -8,9 +8,9 @@ import { Analytics } from "@/components/analytics";
 import { WaitlistForm } from "@/components/waitlist-form";
 
 export const metadata: Metadata = {
-  title: "RentCheck — Is your Pune rent fair?",
+  title: "RentCheck — Is your rent fair?",
   description:
-    "Check any Pune flat's asking rent against real, dated rental observations. RentCheck tells you if it's a good deal, fair, or overpriced — in under 60 seconds.",
+    "Check any flat's asking rent against real, dated rental observations. RentCheck tells you if it's a good deal, fair, or overpriced — in under 60 seconds.",
 };
 
 export default function HomePage() {
@@ -52,7 +52,7 @@ export default function HomePage() {
                 <span className="grid h-6 w-6 place-items-center rounded-full bg-pine text-white">
                   <HouseGlyph />
                 </span>
-                Pune rental price intelligence
+                Rental price intelligence
               </span>
 
               <h1 className="h1 mt-5">
@@ -64,8 +64,8 @@ export default function HomePage() {
                 <strong className="font-semibold text-ink">
                   {totalObs} dated rental observations
                 </strong>{" "}
-                across Pune and tells you — honestly — whether it&apos;s a good
-                deal, fair, or overpriced.
+                across {localities.length} Pune localities and tells you —
+                honestly — whether it&apos;s a good deal, fair, or overpriced.
               </p>
 
               <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -79,7 +79,7 @@ export default function HomePage() {
               </div>
 
               <dl className="mt-8 grid max-w-md grid-cols-3 gap-4 border-t border-line pt-5">
-                <Stat k="Pune localities" v={String(localities.length)} />
+                <Stat k="Cities live" v="Pune" />
                 <Stat k="Rental observations" v={String(totalObs)} />
                 <Stat k="Data since" v="Jan 2026" />
               </dl>
@@ -104,7 +104,7 @@ export default function HomePage() {
       <section className="wrap mt-14 sm:mt-20">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <p className="eyebrow">Average rents in Pune</p>
+            <p className="eyebrow">Average rents · Pune</p>
             <h2 className="h2 mt-1.5">Where do you want to rent?</h2>
           </div>
           <Link href="/rent/pune" className="link-u hidden text-sm sm:block">
@@ -277,8 +277,8 @@ export default function HomePage() {
             <p className="eyebrow">Coming soon</p>
             <h2 className="h3 mt-1.5">Rent alerts for new localities</h2>
             <p className="mt-2 text-[0.875rem] leading-relaxed text-mut">
-              We&apos;re expanding beyond Pune. Leave your email and we&apos;ll
-              tell you when your locality is covered.
+              Pune is live today and more cities are on the way. Leave your
+              email and we&apos;ll tell you when your city and locality are covered.
             </p>
             <div className="mt-4">
               <WaitlistForm

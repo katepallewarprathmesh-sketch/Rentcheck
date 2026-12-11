@@ -208,7 +208,7 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
             <div>
               <h2 className="font-semibold text-white">Know someone hunting for a flat?</h2>
               <p className="mt-1 text-sm leading-relaxed text-white/70">
-                Send them this estimator link. It works in any Pune locality we
+                Send them this estimator link. It works in any locality we
                 cover, no signup needed.
               </p>
             </div>

@@ -6,7 +6,7 @@ import { Analytics } from "@/components/analytics";
 export const metadata: Metadata = {
   title: "Contribute a rental observation",
   description:
-    "Know what a Pune flat actually rents for? Share it anonymously and sharpen every renter's fair-rent estimate.",
+    "Know what a flat actually rents for? Share it anonymously and sharpen every renter's fair-rent estimate.",
 };
 
 interface Props {

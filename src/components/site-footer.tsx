@@ -6,7 +6,7 @@ const COLUMNS = [
     title: "Product",
     links: [
       { href: "/estimate", label: "Rent calculator" },
-      { href: "/rent/pune", label: "Pune localities" },
+      { href: "/rent/pune", label: "Locality guides" },
       { href: "/contribute", label: "Contribute a rent" },
       { href: "/waitlist", label: "Rent alerts" },
     ],
@@ -75,7 +75,7 @@ export function SiteFooter() {
             verify a property in person before paying.
           </p>
           <p className="mt-3 text-xs text-mut">
-            © {new Date().getFullYear()} RentCheck · Pune, India · Estimates
+            © {new Date().getFullYear()} RentCheck · Live in Pune, India · Estimates
             computed from dated rental observations, refreshed as data arrives.
           </p>
         </div>
